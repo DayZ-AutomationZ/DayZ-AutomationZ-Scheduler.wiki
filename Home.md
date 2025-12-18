@@ -1,8 +1,6 @@
 [![dashboard.png](https://i.postimg.cc/cJpPPjBL/dashboard.png)](https://postimg.cc/LqVy1xWc)
 # Dashboard
 
-![Dashboard](../assets/screenshots/dashboard.png)
-
 The Dashboard is your control center.
 
 ## What you can do here
@@ -26,8 +24,6 @@ Use it to validate:
 
 [![tasks.png](https://i.postimg.cc/gJ0Gk1ZY/tasks.png)](https://postimg.cc/t18KBSkf)
 # Tasks
-
-![Tasks](../assets/screenshots/tasks.png)
 
 Tasks are the **automation layer**. A task is a scheduled job that uploads a preset to a server.
 
@@ -83,8 +79,6 @@ You can choose:
 [![profiles.png](https://i.postimg.cc/rsrC0V0L/profiles.png)](https://postimg.cc/7JqTjynB)
 # Profiles
 
-![Profiles](../assets/screenshots/profiles.png)
-
 Profiles store your FTP/FTPS server connection details.
 
 ## Why profiles exist
@@ -114,8 +108,6 @@ Profiles let you store each connection once and reuse it across tasks.
 
 [![mappings.png](https://i.postimg.cc/jSsPKQhQ/mappings.png)](https://postimg.cc/w7G7QNZ7)
 # Mappings
-
-![Mappings](../assets/screenshots/mappings.png)
 
 Mappings are the **safety and precision** layer.
 
@@ -148,8 +140,6 @@ Tasks can run:
 
 [![settings.png](https://i.postimg.cc/SNVjL0Ww/settings.png)](https://postimg.cc/1fn9Pj7H)
 # Settings
-
-![Settings](../assets/screenshots/settings.png)
 
 Settings control the scheduler behavior and file locations.
 
