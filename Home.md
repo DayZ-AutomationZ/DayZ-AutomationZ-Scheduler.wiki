@@ -162,3 +162,35 @@ This is useful if you want to share presets between tools or keep them in a cent
 ## Auto-start scheduler on launch
 If enabled, the scheduler starts automatically when you open the app.
 This is recommended if you run AutomationZ on a dedicated always-on machine.
+
+---
+🧩 Part of AutomationZ Control Center
+This tool is part of the AutomationZ Admin Toolkit:
+
+- AutomationZ Uploader
+- AutomationZ Scheduler
+- AutomationZ Server Backup Scheduler
+- AutomationZ Server Health
+- AutomationZ Config Diff
+- AutomationZ Admin Orchestrator
+- AutomationZ Log Cleanup Scheduler
+
+Together they form a complete server administration solution.
+
+### 💚 Support the project
+
+AutomationZ tools are built for server owners by a server owner.  
+If these tools save you time or help your community, consider supporting development.
+
+☕ Ko-fi: https://ko-fi.com/dannyvandenbrande  
+💬 Discord: https://discord.gg/6g8EPES3BP  
+
+Created by **Danny van den Brande**  
+DayZ AutomationZ
+
+
+Part of the **AutomationZ** project  
+Built to reduce admin workload and remove unnecessary manual server management.
+
+If this tool saves you time or stress, consider supporting development.
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
