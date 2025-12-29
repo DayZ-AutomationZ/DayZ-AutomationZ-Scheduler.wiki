@@ -167,13 +167,16 @@ This is recommended if you run AutomationZ on a dedicated always-on machine.
 🧩 Part of AutomationZ Control Center
 This tool is part of the AutomationZ Admin Toolkit:
 
+- AutomationZ Mod Update Auto Deploy (steam workshop)
+- AutomationZ Restart Companion (works together with Mod Update Auto Deploy)
 - AutomationZ Uploader
 - AutomationZ Scheduler
 - AutomationZ Server Backup Scheduler
 - AutomationZ Server Health
-- AutomationZ Config Diff
+- AutomationZ Config Diff 
 - AutomationZ Admin Orchestrator
 - AutomationZ Log Cleanup Scheduler
+- AutomationZ_Restart_Loop_Guard
 
 Together they form a complete server administration solution.
 
